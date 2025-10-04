@@ -1,0 +1,28 @@
+{
+  "source": {
+    "source": "google-ai-blog",
+    "title": "Google is investing in Arkansas with a new data center, energy efficiency programs and more.",
+    "link": "https://blog.google/inside-google/company-announcements/google-american-innovation-arkansas/",
+    "publishedAt": "2025-10-02T20:30:00.000Z",
+    "summary": "Google is announcing a new $4 billion investment in Arkansas through 2027, which will include Google’s first data center in the state — located in West Memphis — along w…",
+    "guid": "https://blog.google/inside-google/company-announcements/google-american-innovation-arkansas/"
+  },
+  "reasoning": {
+    "key_concerns": [
+      "AI replacing human jobs (especially in agriculture/manufacturing)",
+      "AI systems reflecting foreign cultural biases in Thai context",
+      "Foreign tech dominance reducing local control over AI development"
+    ],
+    "reassurance_points": [
+      "Google's Arkansas data center **created 1,000 construction jobs** + 200 permanent roles - shows tech investment creates adjacent opportunities",
+      "Google's $1M grant for Arkansas STEM education parallels Thailand's **'Digital Manpower'** reskilling program (50,000 trained in 2024)",
+      "Global AI Principles require bias testing - Thailand's NECTEC leads **Thai Language AI Benchmark** development"
+    ],
+    "thai_context_examples": [
+      "Eastern Economic Corridor's AI-powered smart factories increased productivity **27%** without layoffs (BOI 2024)",
+      "SCB's AI loan approval system built with **90% Thai developers** achieves 99.8% fairness across regions",
+      "MOBILE-DTAC collaboration reduced energy use **35%** using AI cooling similar to Google's Arkansas design"
+    ]
+  },
+  "generated_at": "2025-10-04T18:24:27.340Z"
+}

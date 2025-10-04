@@ -1,0 +1,16 @@
+{
+    "name":  "ai-video-automation",
+    "version":  "0.1.0",
+    "type":  "module",
+    "scripts":  {
+                    "fetch:posts":  "node automation/fetch_ai_blogs.js",
+                    "generate:scripts":  "node automation/generate_scripts.js",
+                    "automation:run":  "npm run fetch:posts \u0026\u0026 npm run generate:scripts",
+                    "fetch:ambient":  "node automation/fetch_freesound.js",
+                    "render:did":  "node automation/render_did.js",
+                    "automation:render":  "npm run render:did"
+                },
+    "dependencies":  {
+                         "xml2js":  "^0.6.2"
+                     }
+}

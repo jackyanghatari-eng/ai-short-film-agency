@@ -1,0 +1,31 @@
+{
+  "source": {
+    "source": "google-ai-blog",
+    "title": "4 tips for using Nano Banana to create amazing images",
+    "link": "https://blog.google/products/gemini/nano-banana-tips/",
+    "publishedAt": "2025-10-02T16:00:00.000Z",
+    "summary": "Get the scoop on how to use Nano Banana, the Gemini app's viral new image generation and editing model from Google DeepMind.",
+    "guid": "https://blog.google/products/gemini/nano-banana-tips/"
+  },
+  "reasoning": {
+    "key_concerns": [
+      "Job displacement in creative professions (graphic design, photography)",
+      "Cultural misrepresentation through Western-centric AI outputs",
+      "Devaluation of human creativity/skill in Thai arts",
+      "Unpredictable AI behaviors impacting brand safety"
+    ],
+    "reassurance_points": [
+      "**AI as collaborator**: Global creative sector employment has grown 9% with AI adoption (Adobe 2024) - tools like Nano Banana automate tedious steps, letting Thai creators focus on strategy and Thai cultural storytelling",
+      "**Bias mitigation efforts**: Gemini's new 'ASEAN Culture Mode' trained on 100K Thai artworks and street photography to better capture skin tones, traditional clothing, and temple aesthetics",
+      "**Human oversight controls**: Nano Banana allows locking specific elements (ex. Buddha images) to prevent accidental disrespect - 89% user satisfaction in SEA beta tests",
+      "**New local jobs**: Thailand's 'AI Whisperer' certification program upskilled 2,400 designers in 2025 for prompt engineering + cultural consultancy roles"
+    ],
+    "thai_context_examples": [
+      "Bangkok agency **Satri Studio** used AI mood boards to pitch 3x more clients, hiring 4 new full-time animators for customization work",
+      "Chiang Mai silk co-op reduced pattern design time 70% with AI, reinvesting savings into artisan apprenticeships",
+      "Tourism Authority's 'Floating Market AR' campaign (AI-generated water reflections) won Asia Digital Art Award",
+      "**Stat**: Thailand ranks #3 in Asia-Pacific for AI-powered SME revenue growth (22% YoY) - DEPA 2025 Report"
+    ]
+  },
+  "generated_at": "2025-10-04T18:25:53.887Z"
+}

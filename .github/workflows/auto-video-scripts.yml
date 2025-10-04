@@ -1,0 +1,72 @@
+name: Generate AI Video Scripts
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      max_scripts:
+        description: "Limit scripts per run (optional)"
+        required: false
+        default: "5"
+
+jobs:
+  build-and-generate:
+    runs-on: ubuntu-latest
+    env:
+      MAX_SCRIPTS_PER_RUN: ${{ github.event.inputs.max_scripts || '5' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Fetch latest AI blog posts
+        run: npm run fetch:posts
+
+      - name: Generate Thai video scripts
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_SITE_URL: ${{ secrets.OPENROUTER_SITE_URL || 'https://github.com/YOUR-ORG/YOUR-REPO' }}
+          OPENROUTER_TITLE: "ai-video-generator-github-action"
+        run: npm run generate:scripts
+
+      - name: Upload generated scripts as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-scripts
+          path: generated_scripts
+          retention-days: 7
+
+      - name: Fetch ambient audio cues
+        env:
+          FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          FREESOUND_KEYWORD_LIMIT: ${{ env.FREESOUND_KEYWORD_LIMIT || '3' }}
+        run: npm run fetch:ambient
+
+      - name: Render videos with HeyGen
+        env:
+          HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
+          HEYGEN_AVATAR_ID: ${{ secrets.HEYGEN_AVATAR_ID }}
+          HEYGEN_VOICE_ID: ${{ secrets.HEYGEN_VOICE_ID }}
+          HEYGEN_GROUP_ID: ${{ secrets.HEYGEN_GROUP_ID || '' }}
+          MAX_RENDERS_PER_RUN: ${{ env.MAX_RENDERS_PER_RUN || '2' }}
+        run: npm run render:heygen
+
+      - name: Upload rendered videos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-videos
+          path: render_queue
+          retention-days: 7

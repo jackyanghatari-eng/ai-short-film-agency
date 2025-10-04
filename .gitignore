@@ -1,0 +1,13 @@
+.env
+voice_renders/
+render_queue/
+ambient_audio/
+*.key.txt
+*API*.txt
+*token*.txt
+Ai Avatar API and ID.txt
+elevenlabs.io API.txt
+Freesound API credentials.txt
+openrouter-api.txt
+project gemini API key details.txt
+Githup token.txt

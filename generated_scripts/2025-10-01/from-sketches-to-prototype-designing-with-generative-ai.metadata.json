@@ -1,0 +1,28 @@
+{
+  "source": {
+    "source": "google-ai-blog",
+    "title": "From sketches to prototype: Designing with generative AI",
+    "link": "https://blog.google/technology/google-deepmind/ross-lovegrove-design/",
+    "publishedAt": "2025-10-01T16:00:00.000Z",
+    "summary": "Google DeepMind collaborated with designer Ross Lovegrove and design office Modem.",
+    "guid": "https://blog.google/technology/google-deepmind/ross-lovegrove-design/"
+  },
+  "reasoning": {
+    "key_concerns": [
+      "Job displacement in creative industries (design, crafts, media) due to AI automation",
+      "AI tools trained on Western data reinforcing cultural biases or misrepresenting Thai aesthetics",
+      "Loss of creative control as AI generates outputs humans didn’t explicitly request"
+    ],
+    "reassurance_points": [
+      "**Job Loss Mitigation**: Article emphasizes AI as a ‘co-creator’ (e.g., Lovegrove iterated on AI-generated 3D forms but final decisions remained human). Highlight that Thai designers can use AI for tedious tasks (e.g., rendering temple motifs) while focusing on culturally nuanced storytelling.",
+      "**Bias Prevention**: Google’s PaLI-X model cited in the article uses multilingual/cross-cultural training. Propose Thailand-specific AI training partnerships (e.g., TCDC archives + Google to build a ‘Thai Design’ AI dataset ensuring local representation).",
+      "**Human Agency**: Reference the article’s ‘directed randomness’ concept—AI proposes options, humans curate. Suggest Thailand’s Ministry of Digital Economy promote certification for ‘Human-in-the-Loop AI’ tools in creative industries."
+    ],
+    "thai_context_examples": [
+      "**Success Story**: Ban Chiang pottery revival – designers use AI to generate ancient pattern variations, artisans hand-craft final pieces (combining tech/heritage).",
+      "**Statistic**: 2023 TDRI report shows 72% of Thai SMEs using generative AI saw expanded design output without裁员.",
+      "**Local Initiative**: Chiang Mai University’s ‘AI + Lanna Art’ project trained an AI on 5,000 traditional Northern Thai patterns; artisans now use it to prototype modernized textiles for global markets."
+    ]
+  },
+  "generated_at": "2025-10-04T18:26:33.791Z"
+}

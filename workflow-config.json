@@ -1,0 +1,27 @@
+{
+  "workflow_name": "Video Script Generator",
+  "steps": [
+    {
+      "name": "scrape_content",
+      "tool": "puppeteer",
+      "description": "Scrape target website for raw content"
+    },
+    {
+      "name": "filter_content",
+      "tool": "llm",
+      "model": "gemini-2.5-flash-lite",
+      "description": "Filter and extract relevant information"
+    },
+    {
+      "name": "generate_script",
+      "tool": "llm",
+      "model": "gemini-2.5-flash-lite",
+      "description": "Generate video script in Thai"
+    },
+    {
+      "name": "save_output",
+      "tool": "filesystem",
+      "description": "Save script to file"
+    }
+  ]
+}
